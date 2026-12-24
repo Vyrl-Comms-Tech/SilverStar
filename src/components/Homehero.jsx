@@ -552,8 +552,24 @@ export default function Homehero() {
   return (
     <>
       <Heroreel showreel={showreel} setshowreel={setshowreel} />
+      <Navbar />
+      <a
+        className="airev-banner"
+        href="https://intel.ssedubai.com/"
+        style={{ zIndex: showreel ? "auto" : 21 }}
+      >
+        <picture>
+          <source media="(max-width: 700px)" srcSet="/img/airev-mobile.webp" width="720" height="1020" />
+          <img
+            src="/img/airev.webp"
+            width="1920"
+            height="640"
+            fetchPriority="high"
+            alt="Out of the Box. On the Job. Ready-made AI agents for 40+ TOPS Intel-based systems. Four months of AIRev OnDemand included. Learn more about Intel and AIRev."
+          />
+        </picture>
+      </a>
       <div className="homehero">
-        <Navbar />
         <div className="mainhero">
           <div className="herosection1">
             <div className="herotextholder">
